@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إلى آلاء</title>
+    <link rel="stylesheet" href="alee.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="heart-icon">❤️</div>
+      <h1>إلى الجميلة آلاء...</h1>
+      <p class="intro-text">
+        المره الثالثه هناك كلمات تختبئ في قلبي، واليوم قررت أن تخرج إليكِ.
+      </p>
+
+      <button id="revealBtn">اضغطي هنا يا آلاء</button>
+
+      <div id="messageArea" class="hidden">
+        <div class="message-card">
+          <p id="confessionText"></p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const revealBtn = document.getElementById("revealBtn");
+      const messageArea = document.getElementById("messageArea");
+      const confessionText = document.getElementById("confessionText");
+
+      const message =
+        "آلاء.. منذ اللحظة التي دخلتِ فيها حياتي، تغير كل شيء. اسمكِ ليس مجرد حروف، بل هو آية في الجمال والرقّة. قلبي لم يعد ملكي، بل أصبح ينبض لكِ ومعكِ. أردتُ أن أخبركِ أمام العالم وبكل بساطة: أنا أحبكِ جداً، وأتمنى أن أكون جزءاً من سعادتكِ دائماً.";
+
+      revealBtn.addEventListener("click", () => {
+        revealBtn.style.display = "none"; // إخفاء الزر
+        messageArea.classList.remove("hidden"); // إظهار الرسالة
+
+        // تأثير الكتابة التدريجية
+        let i = 0;
+        confessionText.innerHTML = "";
+        function typeWriter() {
+          if (i < message.length) {
+            confessionText.innerHTML += message.charAt(i);
+            i++;
+            setTimeout(typeWriter, 50);
+          }
+        }
+        typeWriter();
+      });
+    </script>
+  </body>
+</html>

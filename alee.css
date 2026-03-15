@@ -1,0 +1,59 @@
+body {
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 400px;
+    width: 90%;
+}
+
+h1 { color: #d81b60; margin-bottom: 10px; }
+
+.intro-text { color: #555; margin-bottom: 25px; }
+
+button {
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+button:hover { transform: scale(1.1); background-color: #ad1457; }
+
+.hidden { display: none; }
+
+.message-card {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    border-right: 5px solid #d81b60;
+    animation: fadeIn 1.5s ease;
+}
+
+#confessionText {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
